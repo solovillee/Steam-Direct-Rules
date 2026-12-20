@@ -7,5 +7,5 @@ rule-providers:
     path: ./rule-providers/steam-direct.yaml
     interval: 86400
 
-prepend-rules:
++rules:
   - RULE-SET,steam-direct,DIRECT

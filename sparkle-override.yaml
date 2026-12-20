@@ -1,0 +1,11 @@
+rule-providers:
+  steam-direct:
+    type: http
+    behavior: classical
+    format: yaml
+    url: "https://raw.githubusercontent.com/solovillee/Steam-Direct-Rules/main/steam-direct.yaml"
+    path: ./rule-providers/steam-direct.yaml
+    interval: 86400
+
+prepend-rules:
+  - RULE-SET,steam-direct,DIRECT
